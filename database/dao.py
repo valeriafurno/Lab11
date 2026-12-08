@@ -1,5 +1,4 @@
 from database.DB_connect import DBConnect
-from model import stazione
 from model.stazione import Stazione
 from model.tratta import Tratta
 
